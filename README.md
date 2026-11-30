@@ -1,11 +1,12 @@
 ![Laghu · Udgam Labs](./assets/banner.png)
 
-**UDGAM LABS** · Language model · 152M parameters, fully open
-
 # Laghu
 
-**Laghu is a 152M-parameter English chat model trained from scratch for $146 of pretraining compute** (8× A100 for
-13.2 hours; about $194 for the whole project). It read about 71 billion training tokens, roughly 28 times fewer than
+A 152M-parameter English chat model.
+
+[Model page](https://udgamlabs.com/models/laghu) · [Hugging Face](https://huggingface.co/udgamlabs/Laghu) · [Try it](https://udgamlabs.com/models/laghu#try)
+
+**Laghu is a 152M-parameter English chat model trained from scratch** (8× A100 for 13.2 hours of pretraining). It read about 71 billion training tokens, roughly 28 times fewer than
 SmolLM2-135M, yet its base model predicts new text better than SmolLM2-135M and Falcon-H1-Tiny-90M-Base, and the chat
 model is level with SmolLM2-135M-Instruct on chat quality and multi-turn conversation and ahead of it on maths. It
 thinks before it answers (on/off), holds multi-turn conversations and chats, in 163 MB that runs in your browser, with a
@@ -170,4 +171,10 @@ Apache-2.0 for the weights and for Udgam Labs' code. Files that come from karpat
 
 ---
 
-**About Udgam Labs.** Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Udgam (उद्गम) is Sanskrit for origin. [udgamlabs.com](https://udgamlabs.com)
+## About Udgam Labs
+
+Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Today we build free, open and useful AI models, and we publish them with honest numbers and a plain account of where each one falls short. Udgam (उद्गम) is Sanskrit for origin.
+
+[udgamlabs.com](https://udgamlabs.com)
+
+Udgam Labs · AI research from first principles
